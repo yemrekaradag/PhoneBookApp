@@ -1,0 +1,14 @@
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\bin\Debug\net9.0\PhoneBookApp.exe
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\bin\Debug\net9.0\PhoneBookApp.deps.json
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\bin\Debug\net9.0\PhoneBookApp.runtimeconfig.json
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\bin\Debug\net9.0\PhoneBookApp.dll
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\bin\Debug\net9.0\PhoneBookApp.pdb
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.AssemblyInfoInputs.cache
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.AssemblyInfo.cs
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.csproj.CoreCompileInputs.cache
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.dll
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\refint\PhoneBookApp.dll
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.pdb
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\PhoneBookApp.genruntimeconfig.cache
+c:\Users\yemre\OneDrive\Masaüstü\patika\PhoneBookApp\obj\Debug\net9.0\ref\PhoneBookApp.dll
